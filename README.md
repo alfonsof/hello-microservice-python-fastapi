@@ -25,9 +25,13 @@ pip install -r requirements.txt
 uvicorn app.main:app --host 0.0.0.0 --port 8080
 ```
 
-## Verification
+## Quick tests
 
 ```bash
 curl -sf http://localhost:8080/health
 curl -sf http://localhost:8080/hello
 ```
+
+## License
+
+This code is released under the MIT License. See LICENSE file.
